@@ -1,0 +1,21 @@
+Vector Search and Embeddings
+
+An embedding is a numerical representation of text as a list of numbers, called a
+vector. Text with similar meaning produces vectors that are close together in
+vector space. This allows a system to find semantically related content even when
+the exact words do not match.
+
+A vector database stores these embeddings and supports similarity search. When a
+query arrives, it is embedded into the same vector space, and the database returns
+the stored chunks whose vectors are closest to the query vector. Closeness is
+usually measured with cosine similarity or Euclidean distance.
+
+Vector search differs from traditional keyword search. Keyword search matches exact
+terms, while vector search matches meaning. Many production systems combine both in
+a hybrid approach: keyword search for precision on specific terms, and vector search
+for semantic recall. Common vector databases include Chroma, Pinecone, Weaviate, and
+OpenSearch.
+
+Performance considerations for vector search include the choice of embedding model,
+the chunk size used when splitting documents, the number of results retrieved per
+query, and caching strategies to reduce repeated lookups under high load.
